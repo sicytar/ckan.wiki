@@ -1,0 +1,5 @@
+Variable denominada “categoría de investigador” que posee cuatro categorías: A, B, C y D, construidas siguiendo los criterios generales definidos en el Manual de Frascati 2015 que son los siguientes:
+A: El grado o puesto más alto en el que se conduce investigación normalmente; B.Investigadores que trabajan en puestos no tan altos como el puesto más alto (A), pero más avanzados que los recién graduados de doctorado (nivel ISCED 8). C. El primer grado / puesto en el cual un graduado de doctorado recién calificado normalmente sería reclutado. D.Estudiantes de doctorado en el nivel ISCED 8 que participan como investigadores o investigadores que trabajan en puestos que normalmente no requieren doctorado. 
+**Categorías construidas:**
+**A: Programa de Incentivos a los Docentes Investigadores (PIDI) Categorías 1 y 2 o CONICET Superior o Principal; B: PIDI Categoría 3 o CONICET Independiente; C: Categorías 4 y 5 o CONICET Asistente, Adjunto, Becario Postdoctoral; D: CONICET becario doctoral.**
+
