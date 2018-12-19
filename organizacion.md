@@ -1,0 +1,5 @@
+El recurso organizaciones está estructurado de la siguiente manera:
+Cada registro representa una institución de cualquier nivel. Por ejemplo, el organizacion_id 101 corresponde a la Universidad de Buenos Aires. Como esta institución no depende de ninguna superior, el campo nivel de este registro toma el valor 1, el campo institucion_nivel1_id también es el 101 y el campo institucion_nivel1_descripcion es Universidad de Buenos Aires. Los otros niveles institucionales están vacíos.
+En cambio, para una institución que sí depende de instancias superiores, el registro se presenta de este modo:
+La Facultad de Ciencias Exactas y Naturales de la UBA tiene el organizacion_id 122. Su campo nivel toma el valor 2, el campo institucion_nivel2_id también es el 122 y el campo institucion_nivel2_descripcion es Facultad de Ciencias Exactas y Naturales. En este caso, el campo institucion_nivel1_id también es el 101 y el campo institucion_nivel1_descripcion es Universidad de Buenos Aires (ya que depende de la UBA). Los otros niveles institucionales están vacíos.
+Así sucesivamente si se trata de un nivel 3 o inferior.
